@@ -26,7 +26,7 @@ currently  automating doc review and doc-sync checks
 
 ![Merged PRs](https://img.shields.io/badge/Doc_PRs_merged-377-9ece6a?style=for-the-badge)
 ![Files](https://img.shields.io/badge/Files_changed-2%2C507-7aa2f7?style=for-the-badge)
-![Product projects](https://img.shields.io/badge/Product_projects-14-e0af68?style=for-the-badge)
+![Prototypes](https://img.shields.io/badge/Prototypes-19-e0af68?style=for-the-badge)
 ![Lines](https://img.shields.io/badge/Lines_added-110k-bb9af7?style=for-the-badge)
 
 <img src="assets/prs.svg" alt="Merged documentation PRs per month" width="100%" />
@@ -45,24 +45,21 @@ currently  automating doc review and doc-sync checks
 - ✍️ Style: second person, present tense, sentence-case headings, Microsoft Writing Style Guide
 - 🤖 I use AI to catch style and structure problems before a human reviewer has to
 
-## 🧭 Product management: 14 projects
+## 🧭 Product management
 
-| Project | What it covers |
+**19 interactive prototypes · 9+ PRDs and one-pagers · 60+ ranked backlog items**
+
+| Project | What I did |
 | --- | --- |
-| SCIM user provisioning | Automated user lifecycle with enterprise identity providers: provisioning logs, an activity log view, ID generation and a health dashboard. |
-| Permission builder | Custom roles and fine-grained permissions across brands and teams, so admins grant exactly the access a person needs. |
-| Enterprise SSO | Single sign-on setup per brand, with domains, MFA, password rules and clear failure handling. |
-| User management revamp | One user across multiple organisations, with safe deletion scope and stronger account security. |
-| Security hardening | Access-control fixes from a security assessment, including role checks on the organisation settings page. |
-| API client authentication | Client key and secret design, with an audit log of who used what and when. |
-| Sensitive data masking | Hiding personal data in the product so teams see only what they need. |
-| Authentication for AI agents | Identity and access design for AI agents acting on behalf of users. |
-| Business account experience | Phased rollout and UI design for the business account, aligned to the platform design system. |
-| Product release assistance | Supporting every release end to end: sprint and quarterly release checklists, feature demos, release notes and a documentation epic per release, so each launch ships with accurate docs. |
-| Release planning | Prioritising and consolidating items across quarterly releases and sprints. |
-| Customer data platform scope | Defining responsibilities, boundaries and UI work for the CDP. |
-| Communication blackout settings | Controls that stop outreach during defined windows. |
-| Promotion ranking and stacking | Rules for which promotions apply first and how they combine. |
+| Permission builder | Redesigned how admins build custom permission sets. I compared the live UI with the new design in a change log, built a working React prototype (55 commits) and wrote the PRD that makes new standard permissions reach organisation owners by default. |
+| SCIM provisioning | Defined user provisioning with enterprise identity providers: a request log distinct from the audit log, role-mapping UI, a rule that provisioned users are not managed by hand, token generation from the UI, plus a training demo and video plan. 12 prototypes explored the journey and the log. |
+| SSO configuration | Per-brand SSO setup with MFA and exceptions, an OTP recovery flow when SSO fails, just-in-time login, hidden password actions for SSO users, and a self-serve setup flow for SAML and OIDC. |
+| Security assessment remediation | Drove the VAPT release: role-based access checks on 8 pages, a page-gating audit sheet, a CSM guide and an announcement, with a release plan aligned with customer success. |
+| Business accounts | A phased plan for accounts that own many organisations: a platform-team console to create accounts, an owner workspace, and a shared role library defined once and used across organisations. Two PRDs, a one-pager and two prototypes. |
+| Audit logs | Specified audit trails for API client keys and secrets, authentication events and SCIM provisioning, each with a PRD or prototype and clear rules on what is logged and shown. |
+| Release tooling | A release tracker web app (37 commits), a documentation sprint tracker and time-zone dashboards that keep each release and its docs in step. |
+
+**Also owned:** User management revamp, Org-scoped user deletion, Role layer for users, Sessions and inactivity timeout, Sensitive data masking, Authentication for AI agents, CDP import and entity backlog, Communication blackout settings, Promotion ranking and stacking, Release planning.
 
 ## 🛠️ Side projects
 
