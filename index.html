@@ -31,27 +31,28 @@ a{color:var(--acc)}footer{color:var(--mute);font-size:14px;margin-top:64px}
 </head>
 <body>
 <main>
-<nav><a href="#about">About</a><a href="#impact">Impact</a><a href="#work">Work</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<nav><a href="#about">About</a><a href="#impact">Impact</a><a href="#pm">Product</a><a href="#work">Documentation</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
 <header id="about">
 <h1>George Johnson</h1>
-<p class="role">Technical Author at Capillary Technologies</p>
-<p class="lead">I write API reference documentation and user guides for an enterprise loyalty and customer data platform, and I build the tooling that keeps documentation accurate: pull-request driven workflows, automated style checks and AI-assisted review.</p>
+<p class="role">Technical Author and Product Manager at Capillary Technologies</p>
+<p class="lead">I do two jobs on an enterprise loyalty and customer data platform. As a product manager I define projects such as SCIM provisioning, SSO and a permission builder. As a technical author I write the API reference and user guides for them. I also build the tooling that keeps documentation accurate: pull-request driven workflows, automated style checks and AI-assisted review.</p>
 <pre class="term">$ whoami
 george-johnson
 $ george --summary
-role       Technical Author, Capillary Technologies
+role       Technical Author and Product Manager
 writes     API reference · CSM user guides · release notes
-areas      Loyalty and incentives · SCIM and SSO · CDP
+areas      Loyalty and incentives · SCIM · SSO · permissions · CDP
 workflow   Markdown · Git and GitHub PRs · Jira · OpenAPI
 tooling    Python · JavaScript · Claude API
 currently  automating doc review and doc-sync checks</pre>
 </header>
 
 <section id="impact"><h2>Impact</h2>
-<div class="stats"><div><b>377</b><span>merged doc pull requests</span></div><div><b>2,507</b><span>files changed</span></div><div><b>110k</b><span>lines added</span></div><div><b>450</b><span>PRs opened</span></div></div>
+<div class="stats"><div><b>377</b><span>merged doc pull requests</span></div><div><b>2,507</b><span>files changed</span></div><div><b>110k</b><span>lines added</span></div><div><b>13</b><span>product projects</span></div></div>
 <p class="cap">Merged PRs per month, 2026, in the team documentation repository</p><div class="bars"><div class="bar"><i style="height:19%"></i><b>13</b><span>Mar</span></div><div class="bar"><i style="height:66%"></i><b>46</b><span>Apr</span></div><div class="bar"><i style="height:34%"></i><b>24</b><span>May</span></div><div class="bar"><i style="height:39%"></i><b>27</b><span>Jun</span></div><div class="bar"><i style="height:31%"></i><b>22</b><span>Jul</span></div><div class="bar"><i style="height:100%"></i><b>70</b><span>Aug</span></div><div class="bar"><i style="height:41%"></i><b>29</b><span>Sep</span></div><div class="bar"><i style="height:60%"></i><b>42</b><span>Oct</span></div><div class="bar"><i style="height:93%"></i><b>65</b><span>Nov</span></div><div class="bar"><i style="height:54%"></i><b>38</b><span>Dec</span></div></div></section>
+<section id="pm"><h2>Product management: 13 projects</h2><div class="grid"><div class="card"><h3>SCIM user provisioning</h3><p>Automated user lifecycle with enterprise identity providers: provisioning logs, an activity log view, ID generation and a health dashboard.</p></div><div class="card"><h3>Permission builder</h3><p>Custom roles and fine-grained permissions across brands and teams, so admins grant exactly the access a person needs.</p></div><div class="card"><h3>Enterprise SSO</h3><p>Single sign-on setup per brand, with domains, MFA, password rules and clear failure handling.</p></div><div class="card"><h3>User management revamp</h3><p>One user across multiple organisations, with safe deletion scope and stronger account security.</p></div><div class="card"><h3>Security hardening</h3><p>Access-control fixes from a security assessment, including role checks on the organisation settings page.</p></div><div class="card"><h3>API client authentication</h3><p>Client key and secret design, with an audit log of who used what and when.</p></div><div class="card"><h3>Sensitive data masking</h3><p>Hiding personal data in the product so teams see only what they need.</p></div><div class="card"><h3>Authentication for AI agents</h3><p>Identity and access design for AI agents acting on behalf of users.</p></div><div class="card"><h3>Business account experience</h3><p>Phased rollout and UI design for the business account, aligned to the platform design system.</p></div><div class="card"><h3>Release planning</h3><p>Prioritising and consolidating items across quarterly releases and sprints.</p></div><div class="card"><h3>Customer data platform scope</h3><p>Defining responsibilities, boundaries and UI work for the CDP.</p></div><div class="card"><h3>Communication blackout settings</h3><p>Controls that stop outreach during defined windows.</p></div><div class="card"><h3>Promotion ranking and stacking</h3><p>Rules for which promotions apply first and how they combine.</p></div></div></section>
 <section id="work">
-<h2>What I document</h2>
+<h2>Documentation: 11 epics, 377 merged PRs</h2>
 <div class="grid">
 <div class="card"><h3>Loyalty and incentives</h3><p>Rewards, promotions, milestones, cart promotions and end-to-end reward walkthroughs with working request and response examples.</p></div>
 <div class="card"><h3>Identity and access</h3><p>SCIM provisioning, SSO setup, brands, teams, roles and permissions, and user management for enterprise accounts.</p></div>
