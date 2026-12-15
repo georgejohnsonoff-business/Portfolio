@@ -84,3 +84,9 @@ currently  automating doc review and doc-sync checks
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude_API-D97757?style=flat-square)
+
+## 📬 Contact
+
+- Email: [georgejohnsonoff@gmail.com](mailto:georgejohnsonoff@gmail.com)
+- Phone: +91 90747 94320
+- Portfolio: [georgejohnsonoff-business.github.io/Portfolio](https://georgejohnsonoff-business.github.io/Portfolio/)
