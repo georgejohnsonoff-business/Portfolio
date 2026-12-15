@@ -2,9 +2,9 @@
 
 <img src="assets/banner.svg" alt="George Johnson: Associate Technical Writer, API documentation, docs-as-code" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&width=560&lines=Associate+Technical+Writer;API+Reference+Writer;Docs-as-Code+Practitioner;Helping+Product+On+The+Side" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&width=560&lines=Associate+Technical+Writer;API+Reference+Writer;Docs-as-Code+Practitioner;Release+Coordinator+And+Prototyper" alt="Typing SVG" />
 
-**Associate technical writer on an enterprise loyalty and customer data platform. I write the docs for Loyalty+ and Incentives+, and on the side I help the product team with specs, prototypes and testing, mostly around SCIM, SSO and permissions.**
+**Associate technical writer on an enterprise loyalty and customer data platform. I write the docs for Loyalty+ and Incentives+, and alongside them I do the work of an associate product manager: coordinating releases, planning quarters and building prototypes, mostly for SCIM, SSO and permissions.**
 
 **[View the live portfolio site](https://georgejohnsonoff-business.github.io/Portfolio/)**
 
@@ -15,7 +15,7 @@ $ whoami
 george-johnson
 $ george --summary
 role       Associate Technical Writer
-also       helps product with specs, prototypes and testing
+also       release coordination · quarter planning · prototypes
 writes     API reference · CSM user guides · release notes
 areas      Loyalty and incentives · SCIM · SSO · permissions · CDP
 workflow   Markdown · Git and GitHub PRs · Jira · OpenAPI
@@ -46,7 +46,13 @@ currently  automating doc review and doc-sync checks
 - ✍️ Style: second person, present tense, sentence-case headings, Microsoft Writing Style Guide
 - 🤖 I use AI to catch style and structure problems before a human reviewer has to
 
-## 🧭 Side quests: helping product
+## 🧭 Beyond the title: product coordination
+
+**Release coordination:** release dates by cluster, customer communication, sprint release checklists, demo reviews and a release tracker app.
+
+**Quarter planning:** a ranked backlog of 60+ items across five quarters, checked for PRDs and design requests.
+
+**Prototypes:** 19 working prototypes that settled product questions before build.
 
 **19 prototypes built · 9+ specs drafted · 196 doc pages audited · 230 URLs verified**
 
