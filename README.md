@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="George Johnson: Technical Author, API documentation, docs-as-code" width="100%" />
+<img src="assets/banner.svg" alt="George Johnson: Associate Technical Writer, API documentation, docs-as-code" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&width=560&lines=Technical+Author;API+Reference+Writer;Docs-as-Code+Practitioner;AI-Assisted+Documentation+Builder" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&width=560&lines=Associate+Technical+Writer;API+Reference+Writer;Docs-as-Code+Practitioner;Helping+Product+On+The+Side" alt="Typing SVG" />
 
-**Product manager and technical author on an enterprise loyalty and customer data platform. I define projects and support releases, like SCIM provisioning, SSO and a permission builder, write the docs for them, and build the tools that keep those docs accurate.**
+**Associate technical writer on an enterprise loyalty and customer data platform. I write the docs for Loyalty+ and Incentives+, and on the side I help the product team with specs, prototypes and testing, mostly around SCIM, SSO and permissions.**
 
 **[View the live portfolio site](https://georgejohnsonoff-business.github.io/Portfolio/)**
 
@@ -14,7 +14,8 @@
 $ whoami
 george-johnson
 $ george --summary
-role       Technical Author and Product Manager
+role       Associate Technical Writer
+also       helps product with specs, prototypes and testing
 writes     API reference · CSM user guides · release notes
 areas      Loyalty and incentives · SCIM · SSO · permissions · CDP
 workflow   Markdown · Git and GitHub PRs · Jira · OpenAPI
@@ -26,7 +27,7 @@ currently  automating doc review and doc-sync checks
 
 ![Merged PRs](https://img.shields.io/badge/Doc_PRs_merged-377-9ece6a?style=for-the-badge)
 ![Files](https://img.shields.io/badge/Files_changed-2%2C507-7aa2f7?style=for-the-badge)
-![Prototypes](https://img.shields.io/badge/Prototypes-19-e0af68?style=for-the-badge)
+![Prototypes built](https://img.shields.io/badge/Prototypes-19-e0af68?style=for-the-badge)
 ![Lines](https://img.shields.io/badge/Lines_added-110k-bb9af7?style=for-the-badge)
 
 <img src="assets/prs.svg" alt="Merged documentation PRs per month" width="100%" />
@@ -34,8 +35,6 @@ currently  automating doc review and doc-sync checks
 </div>
 
 ---
-
-**Verified before written:** 196 doc pages audited · 230 URLs verified · 75 backlog items checked against tickets · 49 audit log test cases planned.
 
 ## 🧠 About me
 
@@ -47,23 +46,22 @@ currently  automating doc review and doc-sync checks
 - ✍️ Style: second person, present tense, sentence-case headings, Microsoft Writing Style Guide
 - 🤖 I use AI to catch style and structure problems before a human reviewer has to
 
-## 🧭 Product management
+## 🧭 Side quests: helping product
 
-**19 interactive prototypes · 9+ PRDs and one-pagers · 60+ ranked backlog items**
+**19 prototypes built · 9+ specs drafted · 196 doc pages audited · 230 URLs verified**
 
-| Project | What I did |
+| Where I helped | What I did |
 | --- | --- |
-| Permission builder | Redesigned how admins build custom permission sets. I compared the live UI with the new design in a change log, built a working React prototype (55 commits) and wrote the PRD that makes new standard permissions reach organisation owners by default. |
-| SCIM provisioning | Defined user provisioning with enterprise identity providers: a request log distinct from the audit log, role-mapping UI, a rule that provisioned users are not managed by hand, token generation from the UI, plus a training demo and video plan. 12 prototypes explored the journey and the log. |
-| SSO configuration | Per-brand SSO setup with MFA and exceptions, an OTP recovery flow when SSO fails, just-in-time login, hidden password actions for SSO users, and a self-serve setup flow for SAML and OIDC. |
-| Security assessment remediation | Drove the VAPT release: role-based access checks on 8 pages, a page-gating audit sheet, a CSM guide and an announcement, with a release plan aligned with customer success. |
-| Business accounts | A phased plan for accounts that own many organisations: a platform-team console to create accounts, an owner workspace, and a shared role library defined once and used across organisations. Two PRDs, a one-pager and two prototypes. |
-| Multi-factor authentication | Configuration UI, email OTP visibility, enforcement scope and break-glass exceptions. |
-| Login rollout | Coordinated a new login experience across four regions, with release dates, customer communication and traffic comparisons as evidence. |
-| Audit logs | Specified audit trails for API client keys and secrets, authentication events and SCIM provisioning, each with a PRD or prototype and clear rules on what is logged and shown. |
-| Release tooling | A release tracker web app (37 commits), a documentation sprint tracker and time-zone dashboards that keep each release and its docs in step. |
+| Permission builder | Compared the live UI with the new design, built a working prototype and drafted the PRD for giving organisation owners new standard permissions by default. |
+| SCIM provisioning | Prototyped the provisioning log and user journey, helped separate the request log from the audit log, and built the training demo. |
+| SSO configuration | Prototyped SSO setup, MFA exceptions and OTP recovery, and wrote up the edge cases for the team. |
+| Security assessment | Supported the VAPT release with a page-gating audit, a CSM guide and an announcement. |
+| Business accounts | Drafted a one-pager and built two prototypes to explore a shared role library across organisations. |
+| Audit logs | Drafted designs, prototypes and a 49-case test plan for audit trails on API clients, authentication and SCIM. |
+| Multi-factor authentication | Prototyped the settings screen and answered the team's OTP and MFA configuration questions. |
+| Login rollout | Helped coordinate a new login experience region by region, comparing old and new traffic and preparing customer communication. |
 
-**Also owned:** User management revamp, Org-scoped user deletion, Role layer for users, Sessions and inactivity timeout, Sensitive data masking, Authentication for AI agents, CDP import and entity backlog, Communication blackout settings, Promotion ranking and stacking, Release planning.
+**Also helped with:** User management revamp, org-scoped deletion, role layer, session limits, data masking, AI agent authentication, CDP backlog, communication blackout, promotion stacking, release assistance.
 
 ## 🛠️ Side projects
 
