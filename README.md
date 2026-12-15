@@ -35,6 +35,8 @@ currently  automating doc review and doc-sync checks
 
 ---
 
+**Verified before written:** 196 doc pages audited · 230 URLs verified · 75 backlog items checked against tickets · 49 audit log test cases planned.
+
 ## 🧠 About me
 
 - 📚 API reference pages with one house structure: example request, parameters, example response, error codes
@@ -56,6 +58,8 @@ currently  automating doc review and doc-sync checks
 | SSO configuration | Per-brand SSO setup with MFA and exceptions, an OTP recovery flow when SSO fails, just-in-time login, hidden password actions for SSO users, and a self-serve setup flow for SAML and OIDC. |
 | Security assessment remediation | Drove the VAPT release: role-based access checks on 8 pages, a page-gating audit sheet, a CSM guide and an announcement, with a release plan aligned with customer success. |
 | Business accounts | A phased plan for accounts that own many organisations: a platform-team console to create accounts, an owner workspace, and a shared role library defined once and used across organisations. Two PRDs, a one-pager and two prototypes. |
+| Multi-factor authentication | Configuration UI, email OTP visibility, enforcement scope and break-glass exceptions. |
+| Login rollout | Coordinated a new login experience across four regions, with release dates, customer communication and traffic comparisons as evidence. |
 | Audit logs | Specified audit trails for API client keys and secrets, authentication events and SCIM provisioning, each with a PRD or prototype and clear rules on what is logged and shown. |
 | Release tooling | A release tracker web app (37 commits), a documentation sprint tracker and time-zone dashboards that keep each release and its docs in step. |
 
