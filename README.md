@@ -230,6 +230,13 @@ REST and OpenAPI · Markdown · Git and GitHub PRs · GitHub Actions · curl and
 | [Jo-home-automation](https://github.com/georgejohnsonoff-business/Jo-home-automation) | Climate Brain: a room climate controller driven by dew point physics, with a no-hardware simulation mode |
 | [spendwiselygeorge](https://georgejohnsonoff-business.github.io/spendwiselygeorge/) | Personal expense tracker on GitHub Pages |
 
+## 🏆 Recognition
+
+| When | Award | For |
+|---|---|---|
+| Feb 2026 | **Product Rockstars** | Documentation and training for a platform-wide time zone change across several products and many APIs. The nominating product lead wrote: *"They were bold and effective in their delivery, ensuring the training was both clear and convincing, while providing a level of documentation detail that is truly impressive."* |
+| Dec 2025 | **Spot Award** | Certificate of appreciation for outstanding contributions, dedication and excellence in demonstrating the core value of "Making Customer Successful". |
+
 ## 📬 Contact
 
 - Email: [georgejohnsonoff@gmail.com](mailto:georgejohnsonoff@gmail.com)
